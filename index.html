@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elizabeth's Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <h1>elizabeth's Portfolio</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle">☀️</button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="container">
+            <img src="photo/1.jpg" alt="1" class="profile-photo">
+            <h2>Explore. Create. Enjoy. | IT Student</h2>
+            <blockquote>"Learning to turn ideas into working code."</blockquote>
+            <p>Welcome! Explore my journey in tech.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="photo/2.jpg" alt="2" class="about-photo">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>Choosing IT was not my choice; I never expected to pass the entrance examination, and at that time, pursuing a path in technology felt uncertain and unfamiliar. However, being given the opportunity to study in this field become a turning point that shaped my academic joureny.</p>
+                <p>Throughout my studies, I encountered various difficulties and struggled to adapt to the demands of the program. The challenges were often overwhelming; however, they pushed me to develop perseverance, discipline, and resilience. Over time, these experiences allowed me to discover a genuine interest in technology—an interest that continues to motivate me to improve my skills, embrace continuous learning, and grow both academically and professionally.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-horizontal">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>HTML, CSS, C Languages</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Tools</h3>
+                    <ul>
+                        <li>VS Code, Linux</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Teamwork, Problem-Solving</li>
+                        <li>Communication</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Areas</h3>
+                    <ul>
+                        <li>Web Development, Networking</li>
+                        <li>Database Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <img src="photo/3.jpg" alt="3">
+                <h3>Lost and Found Item Recording System</h3>
+                <p>Description: Focuses on recording, storing, searching,and monitoring lost and found items in EVSU Ormoc Campus.</p>
+                <p>Role: Project Proposal Lead. Assistant</p>
+                <p>Tools: Pyrhon 3, Tkinter (ttkbootstrap).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <p>Email:elizabenoya@gmail.com</p>
+            <p>Social: <a href="https://github.com/elyanggg">GitHub</a> | <a href="https://www.facebook.com/elizabeth.benoya">Facebook</a></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
